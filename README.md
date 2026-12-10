@@ -1,6 +1,6 @@
 # VT-Capstone-Summer-2026: Group 1, Project Aria
 
-This repository contains the codebase for our Project Aria eye-gaze tracking and streaming pipeline. It allows a wearer of the Project Aria glasses to stream live video and trigger photo captures based on eye gaze depth, automatically uploading the metadata and images to Google Cloud.
+This repository contains the codebase for our Project Aria eye-gaze tracking and streaming pipeline. It allows a wearer of the Project Aria glasses to stream live video and trigger photo captures based on eye gaze dwell, automatically uploading the metadata and images to Google Cloud.
 
 ## Architecture & Database Design
 
